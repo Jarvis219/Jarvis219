@@ -24,7 +24,7 @@ I design full-stack architectures, build AI agents and Web3 apps, and lead teams
 - 🤖 **AI in production** — RAG, MCP tooling and agent state on Bedrock · Gemini · OpenAI
 - 🎨 **Frontend that feels good** — React / Next.js, plus Three.js + GLSL when the product deserves it
 - 👥 **Tech Lead** — team of 6, code standards, reviews, mentoring
-- 🎮 **Nights & weekends** — three native iOS apps and three indie games, shipped solo to the App Store & Google Play
+- 🎮 **Nights & weekends** — four native iOS apps and three indie games, shipped solo to the App Store & Google Play
 
 ---
 
@@ -71,6 +71,7 @@ flowchart LR
 | **TasteVie** — Vietnam Food Guide | [web](https://jarvis219.github.io/tastevie-site/) | [App Store](https://apps.apple.com/us/app/tastevie-vietnam-food-guide/id6823021446) | Food guide for travellers in Vietnam — 200+ dishes across all 34 provinces, "what to eat right now" by time and city, ordering phrases read aloud, MapKit food map with walking routes, food tours & a stamp passport. 9 languages, GRDB catalog that works offline |
 | **Hộ Chiếu Cuộc Đời** (Life Passport) | [web](https://jarvis219.github.io/life-passport-site/) | [App Store](https://apps.apple.com/us/app/h%E1%BB%99-chi%E1%BA%BFu-cu%E1%BB%99c-%C4%91%E1%BB%9Di/id6822576091) | A passport for small real-life experiences — 74 challenges, stamp each one you do, keep a memory with photos, share designed cards. SwiftUI + GRDB, home-screen widget, ZIP backup, no GPS |
 | **Trạm Ký Ức** (Memory Station) | [web](https://jarvis219.github.io/memory-station-site/) | [App Store](https://apps.apple.com/us/app/memory-station/id6822229655) | Private journal styled as an old railway station — every memory is a ticket with mood, photos and voice notes; timeline, look-back and letters to your future self. Face ID lock, on-device speech-to-text, widgets, VI/EN |
+| **Ngu Meter** — Brain Twister Quiz | [web](https://jarvis219.github.io/ngu-meter-site/) | [App Store](https://apps.apple.com/us/app/ngu-meter-brain-twister-quiz/id6824421704) | Silly 10-question quiz with a "chaos score" — 5,000+ questions that ramp up to brain twisters, offline friend challenges via an 8-character code / QR (seeded rounds, base32 + checksum), daily round, 26 achievements, widget, VI/EN |
 
 **Shipped games — designed, built & released solo**
 
