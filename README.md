@@ -24,7 +24,7 @@ I design full-stack architectures, build AI agents and Web3 apps, and lead teams
 - 🤖 **AI in production** — RAG, MCP tooling and agent state on Bedrock · Gemini · OpenAI
 - 🎨 **Frontend that feels good** — React / Next.js, plus Three.js + GLSL when the product deserves it
 - 👥 **Tech Lead** — team of 6, code standards, reviews, mentoring
-- 🎮 **Nights & weekends** — four native iOS apps and three indie games, shipped solo to the App Store & Google Play
+- 🎮 **Nights & weekends** — four native iOS apps and four indie games, shipped solo to the App Store & Google Play
 
 ---
 
@@ -77,6 +77,7 @@ flowchart LR
 
 | Game | Play now | Stores | Built with |
 | --- | --- | --- | --- |
+| **Nezha: Defy Fate** (Na Tra: Nghịch Mệnh) | [web](https://natra-defy-fate.vercel.app/) | [App Store](https://apps.apple.com/us/app/nezha-defy-fate/id6844444262) | 2D pixel-art action platformer drawn from the Nezha myth — Unity 6 URP 2D, 20 chapters and 19 boss fights, ground & aerial combos with 7 trainable skills, data-driven enemies (11 archetypes), every zone scene generated from level JSON by editor builders, a Python pipeline that turns reference art into sprites, parallax and levels, Unity IAP (prologue + 3 chapters free, one-time unlock), offline, 6 languages |
 | **Vietnam Tower** (Tháp Phố Việt) | [web](https://vietnam-tower-builder.vercel.app/) | [App Store](https://apps.apple.com/us/app/vietnam-tower/id6786195621) | Stack-tower game covering all 63 Vietnamese provinces — Phaser + TypeScript + Vite + Capacitor, 64 unlockable themes, deterministic daily challenge, combo & power-up system, PWA, VI/EN, Vitest on the pure game logic |
 | **Whack-a-Mole** | [web](https://whack-a-mole-web.vercel.app/) | [App Store](https://apps.apple.com/app/6779471870) · [Google Play](https://play.google.com/store/apps/details?id=com.jarvis2192.studio.vn.whackamole) | Ad-free mobile arcade — 600 levels in Unity, plus a Next.js landing & privacy site |
 | **Glimmerling** | [web](https://glimmerling.vercel.app/) | [App Store](https://apps.apple.com/us/app/glimmerling/id6788989829) | Unity 2D lantern-maze game for kids: engine-free C# core (seeded generation, BFS placement, Bresenham line-of-sight) covered by NUnit tests, procedurally generated royalty-free audio, SSR/SSG marketing site |
