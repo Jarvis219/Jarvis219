@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Trần Anh Quang (Jarvis) — Fullstack Developer · Tech Lead · Hanoi, Vietnam">
+  <a href="https://jarvistran.it.com/"><img src="./assets/banner.png" width="100%" alt="Trần Anh Quang (Jarvis) — Tech Lead · Full-stack · AI agents · iOS · Hanoi, Vietnam"></a>
 </p>
 
 <p align="center">
