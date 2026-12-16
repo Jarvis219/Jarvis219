@@ -3,10 +3,6 @@
 </p>
 
 <p align="center">
-  Building for teams in 🇯🇵 Japan &nbsp;·&nbsp; 🇹🇭 Thailand &nbsp;·&nbsp; 🇻🇳 Vietnam
-</p>
-
-<p align="center">
   <a href="https://jarvistran.it.com/"><b>Portfolio</b></a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/tr%E1%BA%A7n-anh-quang-696a51218/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
   <a href="https://www.npmjs.com/package/@jarvis-studio/scheduler-react"><b>npm</b></a> &nbsp;·&nbsp;
@@ -22,6 +18,7 @@ I design full-stack architectures, build AI agents and Web3 apps, and lead teams
 
 - 🏗️ **Architecture first** — microservices over gRPC / NATS, Redis caching, WebSocket streaming
 - 🤖 **AI in production** — RAG, MCP tooling and agent state on Bedrock · Gemini · OpenAI
+- 🛠️ **AI-assisted engineering** — building with Claude Code and Codex
 - 🎨 **Frontend that feels good** — React / Next.js, plus Three.js + GLSL when the product deserves it
 - 👥 **Tech Lead** — team of 6, code standards, reviews, mentoring
 - 🎮 **Nights & weekends** — five native iOS apps and four indie games, shipped solo to the App Store & Google Play
@@ -30,7 +27,7 @@ I design full-stack architectures, build AI agents and Web3 apps, and lead teams
 
 ### Tech stack
 
-<img src="./assets/tech-stack.svg" width="100%" alt="Frontend (Expert): React, Next.js with RSC, TypeScript, Tailwind CSS, Three.js/GLSL, GSAP. Backend (Advanced): Node.js, NestJS, gRPC, NATS, Dapr, Redis, PostgreSQL, MongoDB, DynamoDB, Prisma. AI/LLM (Advanced): AWS Bedrock, Gemini, OpenAI, MCP, RAG, agent tooling and memory. Mobile (Advanced): Swift/SwiftUI, React Native, Capacitor. Web3 (Proficient): Solidity, ethers, wagmi, Hardhat. DevOps (Proficient): Docker, AWS, CI/CD, Sentry, Vercel. Games (Proficient): Unity C#, HTML5 Canvas, Phaser.">
+<img src="./assets/tech-stack.svg" width="100%" alt="Frontend (Expert): React, Next.js with RSC, TypeScript, Tailwind CSS, Three.js/GLSL, GSAP. Backend (Advanced): Node.js, NestJS, gRPC, NATS, Dapr, Redis, PostgreSQL, MongoDB, DynamoDB, Prisma. AI/LLM (Advanced): Claude, OpenAI, Gemini, AWS Bedrock, MCP, RAG, agent tooling and memory, Claude Code, Codex. Mobile (Advanced): Swift/SwiftUI, React Native, Capacitor. Web3 (Proficient): Solidity, ethers, wagmi, Hardhat. DevOps (Proficient): Docker, AWS, CI/CD, Sentry, Vercel. Games (Proficient): Unity C#, HTML5 Canvas, Phaser.">
 
 ---
 
@@ -63,6 +60,13 @@ flowchart LR
 | --- | --- | --- |
 | **BuddyTrading** | Fullstack | Crypto trading platform — realtime market data, NestJS microservices (gRPC / NATS / Dapr), Redis, WebSocket streaming, Hummingbot bots, Solidity contracts. |
 | **Abili AI Platform** | Fullstack | Multi-LLM agent platform for a Japanese client — AWS Bedrock + Gemini, RAG search, MCP tooling, agent state on DynamoDB. |
+
+**Products — Mac & web**
+
+| Product | Link | What it is |
+| --- | --- | --- |
+| **GitLoom** | [web](https://gitloom.jarvistran.it.com/) · [download](https://github.com/Jarvis219/gitloom-site/releases/latest) | Free, native Git client for macOS — Swift + AppKit. Fast commit graph, drag-and-drop merge and rebase, line staging, undo, three-way conflict editor, AI commit messages with your own key |
+| **LinguaFlow** | [web](https://linguaflow.jarvistran.it.com/) | English learning for Vietnamese speakers — CEFR A1–C2 path, four skills, spaced-repetition vocabulary, mock tests and AI feedback. Next.js, TypeScript, Supabase |
 
 **Shipped iOS apps — native Swift / SwiftUI, designed, built & released solo** (iPhone + iPad, offline-first, no account)
 
@@ -105,7 +109,7 @@ flowchart LR
 
 **Currently building** (private repos — happy to walk through the code or architecture on request)
 
-- **LinguaFlow** — native iOS English-learning app. Swift / SwiftUI, Supabase (Postgres, Auth, Edge Functions, Realtime), SwiftData offline cache, AVFoundation + Speech for shadowing. BYOK AI: users bring their own Gemini / Claude / OpenAI key, stored in Keychain.
+- **LinguaFlow for iOS** — the native app alongside the [web version](https://linguaflow.jarvistran.it.com/). Swift / SwiftUI, Supabase (Postgres, Auth, Edge Functions, Realtime), SwiftData offline cache, AVFoundation + Speech for shadowing. BYOK AI: users bring their own Gemini / Claude / OpenAI key, stored in Keychain.
 - **story-video** — local-first storytelling video pipeline: topic → LLM script → human review → voice → rendered video, scene as the unit of everything.
 
 ---

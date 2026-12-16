@@ -8,7 +8,7 @@ of separate <img> badges can.
     python3 tools/gen_stack.py > assets/tech-stack.svg
 
 Icon paths come from Simple Icons (CC0). Colours in icons.json are adjusted for
-legibility on the dark #06050f background, so they are not always the official
+legibility on the dark #0B0C0F background, so they are not always the official
 brand hex.
 """
 
@@ -29,15 +29,17 @@ ICON = 15
 ICON_GAP = 7
 CHIP_PAD = 13
 
-PURPLE = "#7c5cff"
-TEAL = "#00e7c4"
-GREY = "#5a5a78"
+# Same palette as jarvistran.it.com (dark theme)
+BG = "#0B0C0F"
+BLUE = "#8293FF"
+SILVER = "#C4C7CD"
+GREY = "#9A9EA6"
 
 ICONS = json.load(open(os.path.join(os.path.dirname(__file__), "icons.json")))
 
 # (domain, level, level colour, chip accent, [(label, icon slug or None)])
 ROWS = [
-    ("Frontend", "Expert", PURPLE, PURPLE, [
+    ("Frontend", "Expert", BLUE, BLUE, [
         ("React", "react"),
         ("Next.js · RSC", "nextdotjs"),
         ("TypeScript", "typescript"),
@@ -45,7 +47,7 @@ ROWS = [
         ("Three.js / GLSL", "threedotjs"),
         ("GSAP", "greensock"),
     ]),
-    ("Backend", "Advanced", TEAL, TEAL, [
+    ("Backend", "Advanced", SILVER, SILVER, [
         ("Node.js", "nodedotjs"),
         ("NestJS", "nestjs"),
         ("gRPC", None),
@@ -57,33 +59,36 @@ ROWS = [
         ("DynamoDB", "amazondynamodb"),
         ("Prisma", "prisma"),
     ]),
-    ("AI / LLM", "Advanced", TEAL, PURPLE, [
-        ("AWS Bedrock", "amazonwebservices"),
-        ("Gemini", "googlegemini"),
+    ("AI / LLM", "Advanced", SILVER, BLUE, [
+        ("Claude", "claude"),
         ("OpenAI", "openai"),
+        ("Gemini", "googlegemini"),
+        ("AWS Bedrock", "amazonwebservices"),
         ("MCP", "anthropic"),
         ("RAG", None),
         ("agent tooling & memory", None),
+        ("Claude Code", "claude"),
+        ("Codex", "openai"),
     ]),
-    ("Mobile", "Advanced", TEAL, PURPLE, [
+    ("Mobile", "Advanced", SILVER, BLUE, [
         ("Swift / SwiftUI", "swift"),
         ("React Native", "react"),
         ("Capacitor", "capacitor"),
     ]),
-    ("Web3", "Proficient", GREY, TEAL, [
+    ("Web3", "Proficient", GREY, SILVER, [
         ("Solidity", "solidity"),
         ("ethers", "ethereum"),
         ("wagmi", "wagmi"),
         ("Hardhat", None),
     ]),
-    ("DevOps", "Proficient", GREY, TEAL, [
+    ("DevOps", "Proficient", GREY, SILVER, [
         ("Docker", "docker"),
         ("AWS", "amazonwebservices"),
         ("CI/CD", "githubactions"),
         ("Sentry", "sentry"),
         ("Vercel", "vercel"),
     ]),
-    ("Games", "Proficient", GREY, PURPLE, [
+    ("Games", "Proficient", GREY, BLUE, [
         ("Unity (C#)", "unity"),
         ("HTML5 Canvas", "html5"),
         ("Phaser", None),
@@ -145,12 +150,11 @@ def render():
         f'width="{W}" height="{height}" role="img" '
         f'aria-label="Tech stack by domain and depth">',
         "  <defs>",
-        '    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">',
-        '      <path d="M40 0H0V40" fill="none" stroke="#ffffff" '
-        'stroke-opacity="0.03" stroke-width="1"/>',
+        '    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">',
+        '      <circle cx="12" cy="12" r="1" fill="#ffffff" fill-opacity="0.10"/>',
         "    </pattern>",
         "  </defs>",
-        f'  <rect width="{W}" height="{height}" rx="14" fill="#06050f"/>',
+        f'  <rect width="{W}" height="{height}" rx="14" fill="{BG}"/>',
         f'  <rect width="{W}" height="{height}" rx="14" fill="url(#grid)"/>',
         "  <g font-family=\"'Space Grotesk', 'Helvetica Neue', Helvetica, Arial, sans-serif\">",
     ]
@@ -160,7 +164,7 @@ def render():
         o.append(f'    <text x="{PAD_L}" y="{mid + 5:.0f}" font-size="16" '
                  f'fill="#ffffff">{esc(label)}</text>')
 
-        pill_w = text_w(level, 10.5) + 22
+        pill_w = text_w(level, 10.5) + 38
         pill_x = PAD_L + 132
         o.append(f'    <rect x="{pill_x}" y="{mid - 11:.0f}" width="{pill_w:.0f}" '
                  f'height="22" rx="11" fill="{level_color}" fill-opacity="0.16" '
@@ -191,7 +195,7 @@ def render():
                              f'stroke="{accent}" stroke-opacity="0.8"/>')
                     tx = cx + CHIP_PAD + 6 + ICON_GAP
                 o.append(f'    <text x="{tx:.0f}" y="{cy + 20}" font-size="12.5" '
-                         f'fill="#d2d2e4">{esc(text)}</text>')
+                         f'fill="#F2F2EE">{esc(text)}</text>')
                 cx += w + CHIP_GAP
             cy += CHIP_H + 8
 
