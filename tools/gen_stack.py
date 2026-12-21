@@ -29,7 +29,7 @@ ICON = 15
 ICON_GAP = 7
 CHIP_PAD = 13
 
-# Same palette as jarvistran.it.com (dark theme)
+# Same palette as jarvistran.com (dark theme)
 BG = "#0B0C0F"
 BLUE = "#8293FF"
 SILVER = "#C4C7CD"
