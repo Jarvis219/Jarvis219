@@ -105,7 +105,6 @@ flowchart LR
 | --- | --- | --- |
 | **Four Seasons** | [four-seasons.jarvistran.com](https://four-seasons.jarvistran.com) | Interactive 3D fairy-tale island flowing through spring → winter — cherry blossoms, fireflies, falling leaves and snow, with day/night and weather. Three.js |
 | **Crypto Data Space** | [crypto-space.jarvistran.com](https://crypto-space.jarvistran.com) | The crypto market as a sci-fi 3D universe — planets orbit, glow and react to price movement. Vite + React Three Fiber + Web Audio |
-| **MetaMask Social Login** | [metamask-social.jarvistran.com](https://metamask-social.jarvistran.com) | Wallet onboarding without seed phrases — social sign-in + password, Web3 UX experiment |
 
 **Currently building** (private repos — happy to walk through the code or architecture on request)
 
